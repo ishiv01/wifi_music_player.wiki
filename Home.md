@@ -6,5 +6,5 @@ To install it in your phone download the script and then you have to install "ph
 Your friends can access is by connecting to tour wifi hotspot, and then to http://your ip address:8080
 
 The music player should look like this:
-![](http://imgur.com/a/o4rJ7)
+![](http://i.imgur.com/EtWf3L8.png)
 ![](https://imgur.com/a/o4rJ7)
