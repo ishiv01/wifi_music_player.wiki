@@ -7,4 +7,4 @@ Your friends can access is by connecting to tour wifi hotspot, and then to http:
 
 The music player should look like this:
 ![](http://i.imgur.com/EtWf3L8.png)
-![](https://imgur.com/a/o4rJ7)
+![](https://i.imgur.com/mwtqwp9.png)
